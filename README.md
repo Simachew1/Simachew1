@@ -67,13 +67,12 @@ Selected application environments:
 - REDCap – Research data collection platform.
 - ECTR – Clinical Trial Registry deployment.
 ### 3. Institutional Websites and portals development and Deployment
-
-### 4. Docker-Based Application Deployment
+Develop and deploying institutional websites and web portals. Selected websites and portals: 
 - AHRI Website (https://ahri.gov.et)
 - HAMMS Website (https://hamms.ahri.gov.et)
 - AI Innovation Lab (https://ai.ahri.gov.et)
 - Ethics Research portal (https://elearning.ahri.gov.et)
-
+### 4. Docker-Based Application Deployment
 Working with containerized application environments using Docker and Docker Compose.
 
 Key activities:

@@ -1,8 +1,6 @@
-# Simachew-Tenagne
-
 # Hi, I'm Simachew Tenagne 👋
 
-### IT Infrastructure | Systems & Network Engineer | DevOps Enthusiast
+### IT Infrastructure | Systems & Network Engineer | DevOps | ML and AI Enthusiast
 
 📍 Addis Ababa, Ethiopia
 
@@ -21,7 +19,7 @@ My professional interests and experience span several areas of information techn
 - Enterprise IT Infrastructure and Data Center Management
 - Network Administration and Infrastructure Security
 - Linux and Windows Server Administration
-- Huawei Routing, Switching, and Firewall Technologies
+- Cisco & Huawei Routing, Switching, and Firewall Technologies
 - Virtualization and Containerization
 - Docker and Docker Compose
 - Web Server Administration (Nginx and Apache)
@@ -33,12 +31,12 @@ My professional interests and experience span several areas of information techn
 
 | Category | Technologies & Tools |
 |---|---|
-| Networking | Huawei Routers, Switches, VLANs, Routing, NAT |
-| Network Security | Huawei USG Firewalls, Firewall Policies, VPN Concepts |
+| Networking | Cisco & Huawei Routers, Switches, VLANs, Routing, NAT |
+| Network Security | Checkpoint&Huawei USG Firewalls, Firewall Policies, VPN Concepts |
 | Operating Systems | Ubuntu Linux, Windows Server |
 | DevOps & Containers | Docker, Docker Compose, Git, GitHub |
 | Web Technologies | Nginx, Apache, Node.js, PHP, React |
-| Databases | PostgreSQL, Oracle Database |
+| Databases | PostgreSQL, MySQL, Oracle Database |
 | Enterprise Systems | Oracle EBS, Oracle Fusion Cloud, OCI |
 | Infrastructure | Data Centers, DNS, Reverse Proxy, RAID |
 | Development | JavaScript, Next.js, REST APIs |
@@ -52,7 +50,7 @@ Contributing to enterprise IT infrastructure and data center operations.
 
 Key areas:
 - Data center infrastructure administration.
-- Huawei network routing, switching, and firewall configuration.
+- Network routing, switching, and firewall configuration.
 - Internal and external network connectivity.
 - Server infrastructure and application hosting.
 - DNS, NAT, and reverse proxy configuration.
@@ -68,8 +66,13 @@ Selected application environments:
 - IRB – Application migration and domain configuration.
 - REDCap – Research data collection platform.
 - ECTR – Clinical Trial Registry deployment.
+### 3. Institutional Websites and portals development and Deployment
 
-### 3. Docker-Based Application Deployment
+### 4. Docker-Based Application Deployment
+- AHRI Website (https://ahri.gov.et)
+- HAMMS Website (https://hamms.ahri.gov.et)
+- AI Innovation Lab (https://ai.ahri.gov.et)
+- Ethics Research portal (https://elearning.ahri.gov.et)
 
 Working with containerized application environments using Docker and Docker Compose.
 
@@ -81,7 +84,7 @@ Key activities:
 - Managing application ports and persistent storage.
 - Troubleshooting container networking and deployment issues.
 
-### 4. Oracle Enterprise Systems & Cloud
+### 5. Oracle Enterprise Systems & Cloud
 
 Practical exposure to Oracle enterprise application environments.
 
@@ -92,7 +95,7 @@ Areas of experience:
 - Database connectivity and administration.
 - Enterprise application environments and access management.
 
-### 5. Tutor-Connect – Student–Teacher Platform
+### 6. Tutor-Connect – Student–Teacher Platform
 
 An independent software development initiative focused on connecting students with teachers through an accessible and interactive tutoring platform.
 
